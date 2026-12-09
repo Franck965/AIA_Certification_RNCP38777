@@ -1,4 +1,5 @@
 # Bloc 3 : Concevoir et mettre en oeuvre des pipelines de données (pour l'IA)
+# Projet AUTOMATIC FRAUD DETECTION
 
 . Concevoir un système de gestion de données temps réel adapté aux contraintes et normes opérationnelles de l'entreprise, pour gérer efficacement la vélocité, le volume des flux, et la typologie des données.
 
