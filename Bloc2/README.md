@@ -1,4 +1,5 @@
 # Bloc 2 : Concevoir et déployer des architecture de données (pour l'IA)
+# Projet STRIPE
 
 . Identifier les besoins architecturaux en enquêtant sur les contraintes techniques, opérationnelles et normes en vigueur, afin d'établir un cadre conforme aux exigences de l'entreprise.
 
