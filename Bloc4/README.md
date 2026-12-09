@@ -1,4 +1,5 @@
 # Bloc 4 : Construire, déployer et piloter des solutions d'IA
+# Projet FINAL
 
 . Rédiger un cahier des charges pour la solution d'Intelligence Artificielle, afin de répondre aux besoins techniques et économiques de l'organisation, en tenant compte de l'accessibilité pour les personnes en situation de handicap.
 
