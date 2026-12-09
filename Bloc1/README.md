@@ -1,4 +1,5 @@
 # Bloc 1 : Concevoir et piloter la gouvernance des données
+# Projet SPOTIFY
 
 . Concevoir une politique de Data Gouvernance en collaboration avec les parties prenantes, afin d'assurer la conformité aux régulations en vigueur et garantir la qualité, la disponibilité, la sécurité et la confidentialité des données.
 
